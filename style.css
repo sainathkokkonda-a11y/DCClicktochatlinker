@@ -12,7 +12,7 @@
 }
 
 .wa-header {
-    background-color: #1877f2;
+    background-color: #1565c0;
     color: #ffffff;
     padding: 20px;
     text-align: center;
@@ -86,7 +86,7 @@
 .advanced-wa-container select:focus,
 .advanced-wa-container input[type="text"]:focus,
 .advanced-wa-container textarea:focus {
-    border-color: #1877f2;
+    border-color: #1565c0;
 }
 
 .advanced-wa-container textarea {
@@ -95,7 +95,7 @@
 }
 
 #waGenerateBtn, #waCopyBtn, #waTestBtn {
-    background-color: #1877f2;
+    background-color: #1565c0;
     color: white;
     border: none;
     padding: 12px;
